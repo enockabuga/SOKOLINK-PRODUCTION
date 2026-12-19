@@ -27,6 +27,23 @@ The static production bundle is written to `dist`. Build success validates the
 frontend TypeScript and bundling; it does not validate Supabase migrations,
 provider credentials, payments or production readiness.
 
+## Deploy to Netlify
+
+1. Push this repository to GitHub and import it in Netlify as an existing
+   repository. Netlify reads the build command (`npm run build`), publish
+   directory (`dist`) and Node.js 20 version from `netlify.toml`.
+2. In the Netlify site's environment-variable settings, set
+   `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` to your Supabase project's
+   URL and public anon key. These values are embedded in the frontend at build
+   time, so trigger a new deploy after changing them.
+3. Set the deployed site's URL as the Supabase Authentication site URL and add
+   the production URL (and any preview URLs you use) to the allowed redirect
+   URLs.
+4. Trigger the deploy and verify the site. Netlify hosts the static frontend;
+   database migrations and Supabase Edge Functions are deployed separately
+   using the Supabase steps below. Never put a Supabase service-role key or
+   Daraja credentials in frontend or `VITE_` variables.
+
 ## Project guides
 
 - [Setup and current limitations](./SETUP.md)
