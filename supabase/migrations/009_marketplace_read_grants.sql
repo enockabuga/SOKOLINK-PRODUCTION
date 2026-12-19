@@ -1,0 +1,10 @@
+grant select on table public.products to anon, authenticated;
+grant select on table public.order_items to authenticated;
+grant select on table public.counties to anon, authenticated;
+grant select on table public.profiles to authenticated;
+grant select on table public.vendor_profiles to authenticated;
+grant select on table public.rider_profiles to authenticated;
+grant select on table public.vendor_applications to authenticated;
+grant select on table public.orders to authenticated;
+grant select on table public.payments to authenticated;
+grant select on table public.delivery_events to authenticated;

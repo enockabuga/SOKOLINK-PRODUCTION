@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SokoLink</string>
+    <string name="title_activity_main">SokoLink</string>
+    <string name="package_name">co.ke.sokolink</string>
+    <string name="custom_url_scheme">co.ke.sokolink</string>
+</resources>

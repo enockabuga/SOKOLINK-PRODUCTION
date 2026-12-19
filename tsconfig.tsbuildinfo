@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/counties.ts","./src/i18n.ts","./src/main.tsx","./src/supabase.ts","./src/vite-env.d.ts","./src/features/cart/pricing.ts","./src/features/delivery/pricing.ts"],"version":"5.7.3"}
