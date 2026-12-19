@@ -5,7 +5,7 @@ Supabase authentication and data services.
 
 ## Run locally
 
-Requirements: Node.js 20+ and a development Supabase project.
+Requirements: Node.js 24+ and a development Supabase project.
 
 ```powershell
 npm.cmd install
@@ -31,7 +31,7 @@ provider credentials, payments or production readiness.
 
 1. Push this repository to GitHub and import it in Netlify as an existing
    repository. Netlify reads the build command (`npm run build`), publish
-   directory (`dist`) and Node.js 20 version from `netlify.toml`.
+   directory (`dist`) and Node.js 24 version from `netlify.toml`.
 2. In the Netlify site's environment-variable settings, set
    `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` to your Supabase project's
    URL and public anon key. These values are embedded in the frontend at build

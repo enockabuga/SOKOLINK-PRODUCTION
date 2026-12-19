@@ -8,7 +8,7 @@ This source project is **not yet a live deployed service**. You must create and 
 
 ## 1. Requirements
 
-- Node.js 20+
+- Node.js 24+
 - Supabase project
 - Safaricom Daraja developer account for M-Pesa
 - Hosting account (e.g. Vercel, Netlify or Cloudflare Pages)
